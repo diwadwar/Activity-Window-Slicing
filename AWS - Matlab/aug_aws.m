@@ -1,6 +1,6 @@
 %% Augmentation method: AWS - Activity Window Slicing
 %
-% Author: Dawid Warchoł
+% Author: [temporarily deleted because of double-blind review process]
 % 
 % This function augments multivariate time-series data by intelligent slicing.
 % Instead of removing a random excerpt (window), it identifies and removes the excerpt
